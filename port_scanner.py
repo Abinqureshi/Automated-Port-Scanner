@@ -75,7 +75,7 @@ Scan Date & Time    : {datetime.now()}
 
     logging.info("Scan Summary Generated")
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Automated Port Scanner")
     parser.add_argument("target", help="Target IP address to scan")
     parser.add_argument("-t", "--threads", type=int, default=100,
